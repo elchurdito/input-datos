@@ -1,0 +1,34 @@
+name: Actualizar datos desde input.ink
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar los catálogos
+        run: |
+          set -e
+          for f in juegos-argentinos discos-argentinos; do
+            for ext in json csv; do
+              curl -fsSL --retry 3 "https://input.ink/datos/$f.$ext" -o "$f.$ext.tmp"
+              # Un archivo vacío no pisa el anterior
+              if [ -s "$f.$ext.tmp" ]; then mv "$f.$ext.tmp" "$f.$ext"; else rm -f "$f.$ext.tmp"; fi
+            done
+          done
+      - name: Guardar si cambió algo más que la fecha
+        run: |
+          git config user.name 'INPUT datos'
+          git config user.email 'inbox@input.ink'
+          git add -A
+          if git diff --cached --quiet; then echo 'sin cambios'; exit 0; fi
+          if git diff --cached --quiet -- '*.csv' && [ "$(git diff --cached --numstat | awk '{s+=$1} END {print s}')" -le 2 ]; then git reset -q; echo 'solo cambió la fecha'; exit 0; fi
+          git commit -m "Datos actualizados $(date -u +%F)"
+          git push
