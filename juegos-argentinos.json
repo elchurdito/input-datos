@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-11-28",
- "muestra": "Los 20 más nuevos de 75. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-02",
+ "muestra": "Los 20 más nuevos de 80. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 75,
+ "total_en_catalogo": 80,
  "cantidad": 20,
  "datos": [
   {
@@ -20,6 +20,21 @@
    "fecha": "2026-12-03",
    "link_jugar": "https://bitsrulegames.itch.io/phantom-gear-demo",
    "nota_input": "https://input.ink/juegos/phantom-gear-videojuego-argentino-sega-genesis/",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Goblins' Healer",
+   "estudio": "Error 404 Game Studios",
+   "provincia": "",
+   "genero": "aventura",
+   "plataformas": "PC (realidad virtual), Meta Quest",
+   "etapa": "demo",
+   "gratis": true,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-11-26",
+   "link_jugar": "https://store.steampowered.com/app/5551440/Goblins_Healer_Demo/",
+   "nota_input": "https://input.ink/juegos/goblins-healer-juego-realidad-virtual-buenos-aires/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -290,21 +305,6 @@
    "fecha": "2026-10-07",
    "link_jugar": "https://store.steampowered.com/app/5218490/The_Boogeyman/",
    "nota_input": "https://input.ink/juegos/viejo-bolsa-terror-vigilancia-granja/",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "Proyecto Pharus",
-   "estudio": "Terminal 9 Games",
-   "provincia": "",
-   "genero": "terror",
-   "plataformas": "Windows",
-   "etapa": "demo",
-   "gratis": true,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-09-30",
-   "link_jugar": "https://terminal9.itch.io/proyecto-pharus-demo-version",
-   "nota_input": "https://input.ink/juegos/proyecto-pharus-terror-psicologico-espacial/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
  ]
