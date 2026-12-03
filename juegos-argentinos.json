@@ -1,7 +1,7 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "muestra": "Los 20 más nuevos de 80. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
  "total_en_catalogo": 80,
@@ -140,6 +140,21 @@
    "fecha": "2026-11-07",
    "link_jugar": "https://store.steampowered.com/app/4982580/3_Estrellas/",
    "nota_input": "",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Gauchesca",
+   "estudio": "GauchescaTeam",
+   "provincia": "",
+   "genero": "narrativo",
+   "plataformas": "Windows",
+   "etapa": "lanzado",
+   "gratis": true,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-11-03",
+   "link_jugar": "https://store.steampowered.com/app/4607460/Gauchesca/",
+   "nota_input": "https://input.ink/juegos/gauchesca-truco-argentino-novela-visual/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -290,21 +305,6 @@
    "fecha": "2026-10-14",
    "link_jugar": "https://store.steampowered.com/app/5165970/A_Bad_Dream_Trypophobia/",
    "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "El Viejo de la Bolsa (The Boogeyman)",
-   "estudio": "Pierucci Studios",
-   "provincia": "",
-   "genero": "terror",
-   "plataformas": "Windows",
-   "etapa": "lanzado",
-   "gratis": false,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-10-07",
-   "link_jugar": "https://store.steampowered.com/app/5218490/The_Boogeyman/",
-   "nota_input": "https://input.ink/juegos/viejo-bolsa-terror-vigilancia-granja/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
  ]
