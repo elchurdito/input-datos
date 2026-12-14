@@ -1,7 +1,7 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "muestra": "Los 20 más nuevos de 87. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
  "total_en_catalogo": 87,
@@ -64,7 +64,7 @@
    "para_dos": false,
    "fecha": "2026-12-01",
    "link_jugar": "https://osakastudios.itch.io/racerx",
-   "nota_input": "",
+   "nota_input": "https://input.ink/juegos/racer-x-juego-carreras-sangre-combustible/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
