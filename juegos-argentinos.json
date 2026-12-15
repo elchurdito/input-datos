@@ -1,7 +1,7 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "muestra": "Los 20 más nuevos de 87. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
  "total_en_catalogo": 87,
@@ -28,7 +28,7 @@
    "provincia": "",
    "genero": "simulación",
    "plataformas": "PC",
-   "etapa": "proximamente",
+   "etapa": "lanzado",
    "gratis": false,
    "en_navegador": false,
    "para_dos": false,
