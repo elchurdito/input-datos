@@ -1,12 +1,51 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-15",
- "muestra": "Los 20 más nuevos de 244. El catálogo completo, en https://input.ink/musica/discos-argentinos/",
+ "actualizado": "2026-12-18",
+ "muestra": "Los 20 más nuevos de 249. El catálogo completo, en https://input.ink/musica/discos-argentinos/",
  "catalogo_completo": "https://input.ink/musica/discos-argentinos/",
- "total_en_catalogo": 244,
+ "total_en_catalogo": 249,
  "cantidad": 20,
  "datos": [
+  {
+   "artista": "Ojos Locos",
+   "titulo": "Un Mundo Feliz",
+   "fecha": "2026-12-04",
+   "genero": "rock",
+   "provincia": "CABA",
+   "ciudad": "",
+   "sello": "Plaza Independencia Música",
+   "tipo": "estudio",
+   "escuchar": "https://music.apple.com/us/album/un-mundo-feliz/6833532167",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ojos-locos-un-mundo-feliz/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
+  {
+   "artista": "Mónica Papalía",
+   "titulo": "Homenaje a Lilián Saba",
+   "fecha": "2026-12-04",
+   "genero": "folklore",
+   "provincia": "Córdoba",
+   "ciudad": "",
+   "sello": "Registros de Cultura",
+   "tipo": "estudio",
+   "escuchar": "https://open.spotify.com/album/5vvWxhBX8b47dhCr4XWHLH",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/monica-papalia-homenaje-a-lilian-saba/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
+  {
+   "artista": "NISI",
+   "titulo": "Hibiscus Girl",
+   "fecha": "2026-12-03",
+   "genero": "pop",
+   "provincia": "CABA",
+   "ciudad": "",
+   "sello": "Warner Music Latina / Move Concerts",
+   "tipo": "estudio",
+   "escuchar": "https://open.spotify.com/album/4L4d7nGvCl0jhauzIUGyy4",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/nisi-hibiscus-girl/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
   {
    "artista": "Airbag",
    "titulo": "El Club de la Pelea II",
@@ -21,6 +60,19 @@
    "catalogo_input": "https://input.ink/musica/discos-argentinos/"
   },
   {
+   "artista": "Jeremías Esmok, Jenaro Esmok, Juan Pablo Esmok Lew y Alfredo Esmok",
+   "titulo": "Tres Generaciones - El Disco",
+   "fecha": "2026-12-01",
+   "genero": "folklore",
+   "provincia": "",
+   "ciudad": "",
+   "sello": "Independiente",
+   "tipo": "estudio",
+   "escuchar": "https://open.spotify.com/album/7q6CdVRNJP1GG48Xxt0xO0",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/jeremias-esmok-jenaro-esmok-juan-pablo-esmok-lew-y-alfredo-esmok-tres-generaciones-el-disc/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
+  {
    "artista": "Agua de Florero",
    "titulo": "Alegría del hogar",
    "fecha": "2026-11-27",
@@ -31,6 +83,19 @@
    "tipo": "estudio",
    "escuchar": "https://open.spotify.com/album/6cmZBWwI1WzIDfhnPKqUwx",
    "ficha_input": "https://input.ink/musica/discos-argentinos/2026/agua-de-florero-alegria-del-hogar/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
+  {
+   "artista": "Stella Calloni, Juan Martín Medina y Gustavo Maturano",
+   "titulo": "Mujeres y las Montoneras Federales: Voces de la Patria",
+   "fecha": "2026-11-27",
+   "genero": "folklore",
+   "provincia": "Entre Ríos, Córdoba y Mendoza",
+   "ciudad": "",
+   "sello": "Independiente",
+   "tipo": "estudio",
+   "escuchar": "https://open.spotify.com/album/55qvW6SSAMUc6xynRArH4z",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/stella-calloni-juan-martin-medina-y-gustavo-maturano-mujeres-y-las-montoneras-federales-vo/",
    "catalogo_input": "https://input.ink/musica/discos-argentinos/"
   },
   {
@@ -200,71 +265,6 @@
    "tipo": "estudio",
    "escuchar": "https://ancientgate.bandcamp.com/album/the-perpetual-silence",
    "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ancient-gate-the-perpetual-silence/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Barloventos",
-   "titulo": "Relatos de Los 7 mares - Acto Final",
-   "fecha": "2026-11-07",
-   "genero": "metal",
-   "provincia": "Río Negro",
-   "ciudad": "",
-   "sello": "crowderr",
-   "tipo": "estudio",
-   "escuchar": "https://music.apple.com/ar/album/relatos-de-los-7-mares-acto-final/6806187021",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/barloventos-relatos-de-los-7-mares-acto-final/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Gonzalo Daino",
-   "titulo": "EL MUSEO SOY YO",
-   "fecha": "2026-11-06",
-   "genero": "indie",
-   "provincia": "Buenos Aires",
-   "ciudad": "",
-   "sello": "Independiente",
-   "tipo": "estudio",
-   "escuchar": "https://gonzalodaino.bandcamp.com/album/el-museo-soy-yo",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/gonzalo-daino-el-museo-soy-yo/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Los Besos",
-   "titulo": "El amor es un hábito nervioso",
-   "fecha": "2026-11-06",
-   "genero": "pop",
-   "provincia": "",
-   "ciudad": "",
-   "sello": "Altafonte bajo licencia exclusiva de Paula Trama",
-   "tipo": "estudio",
-   "escuchar": "https://music.apple.com/us/album/el-amor-es-un-h%C3%A1bito-nervioso/6823245394",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/los-besos-el-amor-es-un-habito-nervioso/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Fer Sánchez",
-   "titulo": "Introspección: Laberinto de silencio",
-   "fecha": "2026-11-06",
-   "genero": "folklore",
-   "provincia": "Buenos Aires",
-   "ciudad": "",
-   "sello": "Independiente",
-   "tipo": "estudio",
-   "escuchar": "https://open.spotify.com/album/1bdDlQWqJqw2SLbCKRKcea",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/fer-sanchez-introspeccion-laberinto-de-silencio/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Piba",
-   "titulo": "Sistemático",
-   "fecha": "2026-11-05",
-   "genero": "rock",
-   "provincia": "",
-   "ciudad": "",
-   "sello": "Hora Cero Records",
-   "tipo": "estudio",
-   "escuchar": "https://open.spotify.com/album/5kJAYufFtMzWBxmSIzhINB",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/piba-sistematico/",
    "catalogo_input": "https://input.ink/musica/discos-argentinos/"
   }
  ]
