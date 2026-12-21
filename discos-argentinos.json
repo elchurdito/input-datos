@@ -1,12 +1,38 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-18",
- "muestra": "Los 20 más nuevos de 249. El catálogo completo, en https://input.ink/musica/discos-argentinos/",
+ "actualizado": "2026-12-21",
+ "muestra": "Los 20 más nuevos de 251. El catálogo completo, en https://input.ink/musica/discos-argentinos/",
  "catalogo_completo": "https://input.ink/musica/discos-argentinos/",
- "total_en_catalogo": 249,
+ "total_en_catalogo": 251,
  "cantidad": 20,
  "datos": [
+  {
+   "artista": "DJ Tao",
+   "titulo": "Primera en casa",
+   "fecha": "2026-12-10",
+   "genero": "urbano",
+   "provincia": "Buenos Aires",
+   "ciudad": "",
+   "sello": "DJ Tao / Warner Music Chile",
+   "tipo": "estudio",
+   "escuchar": "https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/dj-tao-primera-en-casa/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
+  {
+   "artista": "Los Caligaris",
+   "titulo": "Cuarteteros de Corazón",
+   "fecha": "2026-12-10",
+   "genero": "cuarteto",
+   "provincia": "Córdoba",
+   "ciudad": "",
+   "sello": "KMS Producciones / Popartdiscos Internacional",
+   "tipo": "estudio",
+   "escuchar": "https://music.apple.com/us/album/cuarteteros-de-coraz%C3%B3n/6843154699",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/los-caligaris-cuarteteros-de-corazon/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
   {
    "artista": "Ojos Locos",
    "titulo": "Un Mundo Feliz",
@@ -239,32 +265,6 @@
    "tipo": "estudio",
    "escuchar": "https://music.apple.com/ar/album/memory-rewrite/6823359891",
    "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ezkiel-memory-rewrite/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "YSY A",
-   "titulo": "EL TRAP DE TU PAÍS",
-   "fecha": "2026-11-11",
-   "genero": "trap",
-   "provincia": "",
-   "ciudad": "",
-   "sello": "Sponsor Dios",
-   "tipo": "estudio",
-   "escuchar": "https://music.apple.com/us/album/el-trap-de-tu-pa%C3%ADs/6833144869",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ysy-a-el-trap-de-tu-pais/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Ancient Gate",
-   "titulo": "The Perpetual Silence",
-   "fecha": "2026-11-08",
-   "genero": "metal",
-   "provincia": "",
-   "ciudad": "",
-   "sello": "Independiente",
-   "tipo": "estudio",
-   "escuchar": "https://ancientgate.bandcamp.com/album/the-perpetual-silence",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ancient-gate-the-perpetual-silence/",
    "catalogo_input": "https://input.ink/musica/discos-argentinos/"
   }
  ]

@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-18",
- "muestra": "Los 20 más nuevos de 100. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-21",
+ "muestra": "Los 20 más nuevos de 101. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 100,
+ "total_en_catalogo": 101,
  "cantidad": 20,
  "datos": [
   {
@@ -263,6 +263,21 @@
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
+   "titulo": "El Camino del Bibliotecario",
+   "estudio": "Grupo de Biblioteconomía 2 del IFTS 13 (Lime el Limon)",
+   "provincia": "CABA",
+   "genero": "educativo",
+   "plataformas": "PC, navegador, celular",
+   "etapa": "demo",
+   "gratis": true,
+   "en_navegador": true,
+   "para_dos": false,
+   "fecha": "2026-11-05",
+   "link_jugar": "https://lime-el-limon.itch.io/el-camino-del-bibliotecario",
+   "nota_input": "",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
    "titulo": "Gauchesca",
    "estudio": "GauchescaTeam",
    "provincia": "",
@@ -290,21 +305,6 @@
    "fecha": "2026-11-02",
    "link_jugar": "https://store.steampowered.com/app/3484110/Gourmet_Zombie/",
    "nota_input": "https://input.ink/juegos/gourmet-zombie-cocinar-zombi-limpiar-sangre/",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "GBA – Villa Dorrego",
-   "estudio": "ArgieGames",
-   "provincia": "Buenos Aires",
-   "genero": "acción",
-   "plataformas": "Navegador · Windows",
-   "etapa": "demo",
-   "gratis": true,
-   "en_navegador": true,
-   "para_dos": false,
-   "fecha": "2026-11-01",
-   "link_jugar": "https://argiegames.itch.io/gba",
-   "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
  ]
