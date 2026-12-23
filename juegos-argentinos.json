@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-21",
- "muestra": "Los 20 más nuevos de 101. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-23",
+ "muestra": "Los 20 más nuevos de 106. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 101,
+ "total_en_catalogo": 106,
  "cantidad": 20,
  "datos": [
   {
@@ -34,7 +34,7 @@
    "para_dos": false,
    "fecha": "2026-12-11",
    "link_jugar": "https://store.steampowered.com/app/5149680/Kiosco_Simulator/",
-   "nota_input": "",
+   "nota_input": "https://input.ink/juegos/kiosco-simulator-turno-noche-kiosco-barrio/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -74,7 +74,7 @@
    "genero": "plataformas",
    "plataformas": "PC (Windows) · Sega Mega Drive (ROM)",
    "etapa": "lanzado",
-   "gratis": true,
+   "gratis": false,
    "en_navegador": false,
    "para_dos": false,
    "fecha": "2026-12-03",
@@ -155,6 +155,21 @@
    "fecha": "2026-11-26",
    "link_jugar": "https://store.steampowered.com/app/5551440/Goblins_Healer_Demo/",
    "nota_input": "https://input.ink/juegos/goblins-healer-juego-realidad-virtual-buenos-aires/",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Polaris",
+   "estudio": "Reedlier (Octavio Percivaldi)",
+   "provincia": "Córdoba",
+   "genero": "terror",
+   "plataformas": "PC (Windows, macOS y Linux)",
+   "etapa": "demo",
+   "gratis": true,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-11-21",
+   "link_jugar": "https://reedlier.itch.io/polaris",
+   "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -290,21 +305,6 @@
    "fecha": "2026-11-03",
    "link_jugar": "https://store.steampowered.com/app/4607460/Gauchesca/",
    "nota_input": "https://input.ink/juegos/gauchesca-truco-argentino-novela-visual/",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "Gourmet Zombie",
-   "estudio": "LCB Game Studio",
-   "provincia": "CABA",
-   "genero": "terror",
-   "plataformas": "PC",
-   "etapa": "lanzado",
-   "gratis": true,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-11-02",
-   "link_jugar": "https://store.steampowered.com/app/3484110/Gourmet_Zombie/",
-   "nota_input": "https://input.ink/juegos/gourmet-zombie-cocinar-zombi-limpiar-sangre/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
  ]
