@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-23",
- "muestra": "Los 20 más nuevos de 106. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-24",
+ "muestra": "Los 20 más nuevos de 111. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 106,
+ "total_en_catalogo": 111,
  "cantidad": 20,
  "datos": [
   {
@@ -35,6 +35,36 @@
    "fecha": "2026-12-11",
    "link_jugar": "https://store.steampowered.com/app/5149680/Kiosco_Simulator/",
    "nota_input": "https://input.ink/juegos/kiosco-simulator-turno-noche-kiosco-barrio/",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Keepers of Vyrellia",
+   "estudio": "Ghost Pixel",
+   "provincia": "Córdoba",
+   "genero": "roguelike",
+   "plataformas": "PC (Windows, Steam)",
+   "etapa": "demo",
+   "gratis": true,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-12-08",
+   "link_jugar": "https://store.steampowered.com/app/3973590/Keepers_Of_Vyrellia/",
+   "nota_input": "",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Spellthief: The Borrowed Galaxy",
+   "estudio": "Laneba Studio — Isaías Rachid",
+   "provincia": "",
+   "genero": "roguelike",
+   "plataformas": "PC (Windows, itch.io)",
+   "etapa": "demo",
+   "gratis": true,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-12-04",
+   "link_jugar": "https://laneba-studio.itch.io/spellthief-the-borrowed-galaxy",
+   "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -275,36 +305,6 @@
    "fecha": "2026-11-07",
    "link_jugar": "https://store.steampowered.com/app/4982580/3_Estrellas/",
    "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "El Camino del Bibliotecario",
-   "estudio": "Grupo de Biblioteconomía 2 del IFTS 13 (Lime el Limon)",
-   "provincia": "CABA",
-   "genero": "educativo",
-   "plataformas": "PC, navegador, celular",
-   "etapa": "demo",
-   "gratis": true,
-   "en_navegador": true,
-   "para_dos": false,
-   "fecha": "2026-11-05",
-   "link_jugar": "https://lime-el-limon.itch.io/el-camino-del-bibliotecario",
-   "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "Gauchesca",
-   "estudio": "GauchescaTeam",
-   "provincia": "",
-   "genero": "narrativo",
-   "plataformas": "Windows",
-   "etapa": "beta",
-   "gratis": true,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-11-03",
-   "link_jugar": "https://store.steampowered.com/app/4607460/Gauchesca/",
-   "nota_input": "https://input.ink/juegos/gauchesca-truco-argentino-novela-visual/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
  ]
