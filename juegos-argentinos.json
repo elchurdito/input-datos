@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-24",
- "muestra": "Los 20 más nuevos de 111. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-25",
+ "muestra": "Los 20 más nuevos de 114. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 111,
+ "total_en_catalogo": 114,
  "cantidad": 20,
  "datos": [
   {
@@ -199,7 +199,7 @@
    "para_dos": false,
    "fecha": "2026-11-21",
    "link_jugar": "https://reedlier.itch.io/polaris",
-   "nota_input": "",
+   "nota_input": "https://input.ink/juegos/polaris-juego-terror-cordobes-camaras-fijas/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
