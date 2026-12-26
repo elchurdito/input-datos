@@ -1,12 +1,38 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-25",
- "muestra": "Los 20 más nuevos de 252. El catálogo completo, en https://input.ink/musica/discos-argentinos/",
+ "actualizado": "2026-12-26",
+ "muestra": "Los 20 más nuevos de 254. El catálogo completo, en https://input.ink/musica/discos-argentinos/",
  "catalogo_completo": "https://input.ink/musica/discos-argentinos/",
- "total_en_catalogo": 252,
+ "total_en_catalogo": 254,
  "cantidad": 20,
  "datos": [
+  {
+   "artista": "SER",
+   "titulo": "La Vida Baila Live Session",
+   "fecha": "2026-12-17",
+   "genero": "pop",
+   "provincia": "Buenos Aires",
+   "ciudad": "",
+   "sello": "Virgin Music Argentina",
+   "tipo": "en vivo",
+   "escuchar": "https://open.spotify.com/album/18w6vVJb1vwFc170PbmGZV",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ser-la-vida-baila-live-session/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
+  {
+   "artista": "Koino Yokan",
+   "titulo": "Todo Está Pasando Ahora",
+   "fecha": "2026-12-15",
+   "genero": "indie",
+   "provincia": "CABA",
+   "ciudad": "",
+   "sello": "Altafonte",
+   "tipo": "estudio",
+   "escuchar": "https://open.spotify.com/album/1fTju0GPJfM6ZVeccEKH5g",
+   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/koino-yokan-todo-esta-pasando-ahora/",
+   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
+  },
   {
    "artista": "DJ Tao",
    "titulo": "Primera en casa",
@@ -239,32 +265,6 @@
    "tipo": "en vivo",
    "escuchar": "https://open.spotify.com/album/0nOV47HzoOa3cC1sTDLlQF",
    "ficha_input": "https://input.ink/musica/discos-argentinos/2026/pachecos-bajo-la-parra/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Sol Bardi",
-   "titulo": "Para las horas mías",
-   "fecha": "2026-11-11",
-   "genero": "folklore",
-   "provincia": "CABA",
-   "ciudad": "",
-   "sello": "Independiente",
-   "tipo": "estudio",
-   "escuchar": "https://open.spotify.com/album/3YxeCgkqbiT5p8crf59bLK",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/sol-bardi-para-las-horas-mias/",
-   "catalogo_input": "https://input.ink/musica/discos-argentinos/"
-  },
-  {
-   "artista": "Ezkiel",
-   "titulo": "Memory Rewrite",
-   "fecha": "2026-11-11",
-   "genero": "electrónica",
-   "provincia": "",
-   "ciudad": "",
-   "sello": "Amsys Records",
-   "tipo": "estudio",
-   "escuchar": "https://music.apple.com/ar/album/memory-rewrite/6823359891",
-   "ficha_input": "https://input.ink/musica/discos-argentinos/2026/ezkiel-memory-rewrite/",
    "catalogo_input": "https://input.ink/musica/discos-argentinos/"
   }
  ]
