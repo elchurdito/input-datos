@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-26",
- "muestra": "Los 20 más nuevos de 114. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-27",
+ "muestra": "Los 20 más nuevos de 115. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 114,
+ "total_en_catalogo": 115,
  "cantidad": 20,
  "datos": [
   {
@@ -64,6 +64,21 @@
    "para_dos": false,
    "fecha": "2026-12-04",
    "link_jugar": "https://laneba-studio.itch.io/spellthief-the-borrowed-galaxy",
+   "nota_input": "",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Quiero un mate",
+   "estudio": "Fedfoz productions",
+   "provincia": "",
+   "genero": "terror",
+   "plataformas": "PC",
+   "etapa": "lanzado",
+   "gratis": false,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-12-04",
+   "link_jugar": "https://store.steampowered.com/app/5624000/Quiero_un_mate/",
    "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
@@ -289,21 +304,6 @@
    "para_dos": true,
    "fecha": "2026-11-10",
    "link_jugar": "https://store.steampowered.com/app/3164070/Bros_Survivors/",
-   "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "3 Estrellas",
-   "estudio": "Midnight Sunrise",
-   "provincia": "",
-   "genero": "deportes",
-   "plataformas": "PC (Steam, Windows)",
-   "etapa": "lanzado",
-   "gratis": false,
-   "en_navegador": false,
-   "para_dos": true,
-   "fecha": "2026-11-07",
-   "link_jugar": "https://store.steampowered.com/app/4982580/3_Estrellas/",
    "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
