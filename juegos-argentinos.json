@@ -1,12 +1,27 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-27",
- "muestra": "Los 20 más nuevos de 115. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-29",
+ "muestra": "Los 20 más nuevos de 123. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 115,
+ "total_en_catalogo": 123,
  "cantidad": 20,
  "datos": [
+  {
+   "titulo": "Trapitos",
+   "estudio": "Tomás Cerdeira (desarrollador independiente)",
+   "provincia": "",
+   "genero": "simulación",
+   "plataformas": "PC y celulares, navegador",
+   "etapa": "lanzado",
+   "gratis": true,
+   "en_navegador": true,
+   "para_dos": false,
+   "fecha": "2026-12-22",
+   "link_jugar": "https://www.trapitos.xyz/play/",
+   "nota_input": "",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
   {
    "titulo": "Blink and Die Replay",
    "estudio": "Sureksu",
@@ -35,6 +50,21 @@
    "fecha": "2026-12-11",
    "link_jugar": "https://store.steampowered.com/app/5149680/Kiosco_Simulator/",
    "nota_input": "https://input.ink/juegos/kiosco-simulator-turno-noche-kiosco-barrio/",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Abduct & Destroy VR: Alien Chaos",
+   "estudio": "Studio Soup",
+   "provincia": "",
+   "genero": "acción",
+   "plataformas": "Meta Quest",
+   "etapa": "beta",
+   "gratis": true,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-12-10",
+   "link_jugar": "https://www.meta.com/experiences/abduct-destroy-vr-alien-chaos/26535119446173341/",
+   "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -274,36 +304,6 @@
    "para_dos": false,
    "fecha": "2026-11-12",
    "link_jugar": "https://store.steampowered.com/app/5115320/Jump_Bald/",
-   "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "Rulebound",
-   "estudio": "Garage Monke",
-   "provincia": "",
-   "genero": "terror",
-   "plataformas": "PC (Windows, itch.io)",
-   "etapa": "lanzado",
-   "gratis": false,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-11-10",
-   "link_jugar": "https://garagemonke.itch.io/rulebound",
-   "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "Bros Survivors",
-   "estudio": "Brotime Games",
-   "provincia": "Santa Fe",
-   "genero": "acción",
-   "plataformas": "PC (Windows)",
-   "etapa": "lanzado",
-   "gratis": true,
-   "en_navegador": false,
-   "para_dos": true,
-   "fecha": "2026-11-10",
-   "link_jugar": "https://store.steampowered.com/app/3164070/Bros_Survivors/",
    "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
