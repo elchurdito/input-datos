@@ -1,10 +1,10 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-29",
- "muestra": "Los 20 más nuevos de 123. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
+ "actualizado": "2026-12-30",
+ "muestra": "Los 20 más nuevos de 125. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
- "total_en_catalogo": 123,
+ "total_en_catalogo": 125,
  "cantidad": 20,
  "datos": [
   {
@@ -19,7 +19,7 @@
    "para_dos": false,
    "fecha": "2026-12-22",
    "link_jugar": "https://www.trapitos.xyz/play/",
-   "nota_input": "",
+   "nota_input": "https://input.ink/juegos/trapitos-juego-cuidar-autos-buenos-aires/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -140,6 +140,21 @@
    "fecha": "2026-12-03",
    "link_jugar": "https://quilombo-interactive.itch.io/fichin-pinball-porteno",
    "nota_input": "",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
+  {
+   "titulo": "Hora Fatal",
+   "estudio": "miguelNunesGame",
+   "provincia": "",
+   "genero": "terror",
+   "plataformas": "Navegador",
+   "etapa": "demo",
+   "gratis": true,
+   "en_navegador": true,
+   "para_dos": false,
+   "fecha": "2026-12-03",
+   "link_jugar": "https://miguelnunesgame.itch.io/hora-fatal",
+   "nota_input": "https://input.ink/juegos/hora-fatal-repartidor-cementerio-chacarita/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -289,21 +304,6 @@
    "para_dos": false,
    "fecha": "2026-11-12",
    "link_jugar": "https://store.steampowered.com/app/4136760/TowerBits8/",
-   "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "Jump Bald",
-   "estudio": "Symbio Studio",
-   "provincia": "",
-   "genero": "plataformas",
-   "plataformas": "PC (Windows)",
-   "etapa": "lanzado",
-   "gratis": false,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-11-12",
-   "link_jugar": "https://store.steampowered.com/app/5115320/Jump_Bald/",
    "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
