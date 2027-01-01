@@ -1,12 +1,27 @@
 {
  "fuente": "INPUT (https://input.ink)",
  "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Citar: «Fuente: INPUT (input.ink)» con link.",
- "actualizado": "2026-12-30",
+ "actualizado": "2027-01-01",
  "muestra": "Los 20 más nuevos de 125. El catálogo completo, en https://input.ink/juegos/juegos-argentinos/",
  "catalogo_completo": "https://input.ink/juegos/juegos-argentinos/",
  "total_en_catalogo": 125,
  "cantidad": 20,
  "datos": [
+  {
+   "titulo": "Los Fantasmas del Parque",
+   "estudio": "Fernando Raggetti",
+   "provincia": "",
+   "genero": "simulación",
+   "plataformas": "PC (Windows)",
+   "etapa": "beta",
+   "gratis": false,
+   "en_navegador": false,
+   "para_dos": false,
+   "fecha": "2026-12-31",
+   "link_jugar": "https://store.steampowered.com/app/5412480/Los_Fantasmas_del_Parque/",
+   "nota_input": "https://input.ink/juegos/italpark-videojuego-los-fantasmas-del-parque/",
+   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
+  },
   {
    "titulo": "Trapitos",
    "estudio": "Tomás Cerdeira (desarrollador independiente)",
@@ -94,7 +109,7 @@
    "para_dos": false,
    "fecha": "2026-12-04",
    "link_jugar": "https://laneba-studio.itch.io/spellthief-the-borrowed-galaxy",
-   "nota_input": "",
+   "nota_input": "https://input.ink/juegos/spellthief-ataques-enemigos-poderes-propios/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -109,7 +124,7 @@
    "para_dos": false,
    "fecha": "2026-12-04",
    "link_jugar": "https://store.steampowered.com/app/5624000/Quiero_un_mate/",
-   "nota_input": "",
+   "nota_input": "https://input.ink/juegos/quiero-un-mate-juego-terror-edificio-porteno/",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   },
   {
@@ -289,21 +304,6 @@
    "para_dos": false,
    "fecha": "2026-11-13",
    "link_jugar": "https://store.steampowered.com/app/5365570/MATE_This_Place_is_a_MESS/",
-   "nota_input": "",
-   "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
-  },
-  {
-   "titulo": "TowerBits8",
-   "estudio": "ZatoMeisis",
-   "provincia": "",
-   "genero": "estrategia",
-   "plataformas": "PC (Steam, Windows)",
-   "etapa": "lanzado",
-   "gratis": false,
-   "en_navegador": false,
-   "para_dos": false,
-   "fecha": "2026-11-12",
-   "link_jugar": "https://store.steampowered.com/app/4136760/TowerBits8/",
    "nota_input": "",
    "catalogo_input": "https://input.ink/juegos/juegos-argentinos/"
   }
